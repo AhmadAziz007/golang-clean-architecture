@@ -1,0 +1,28 @@
+### GET request to example server
+GET http://localhost:3000/api/categories
+
+### GET 1 request to example server
+GET http://localhost:3000/api/categories1
+
+### POST register
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+  "id": "ahmad",
+  "name": "Ahmad",
+  "password": "rahasia"
+}
+
+### POST login
+POST http://localhost:3000/api/users/_login
+Content-Type: application/json
+
+{
+  "id": "ahmad",
+  "password": "rahasia"
+}
+
+###GET current
+GET http://localhost:3000/api/users/_current
+Authorization: 6aad5c5d-18fe-49bd-be49-64b3b29aaf60
